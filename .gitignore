@@ -1,0 +1,50 @@
+# ===== 数据与第三方依赖（不入库） =====
+# 数据集（HSSD/HM3D/YCB 等，约 13 GB）
+/data/
+# 第三方 habitat-lab v0.3.0 源码（本地安装依赖，约 91 MB，含 79 MB 宣传媒体）
+/habitat-lab/
+
+# ===== Python 缓存与构建产物 =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.eggs/
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# ===== 运行输出 / 日志 / 临时文件 =====
+*.log
+*.part
+*.dlpart
+outputs/
+outputs_v2/
+logs/
+videos/
+wandb/
+tb/
+checkpoints/
+*.pth
+*.ckpt
+*.mp4
+
+# ===== 虚拟环境 / 密钥 =====
+.venv/
+venv/
+.env
+.env.*
+*.pem
+
+# ===== IDE / 系统文件 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp

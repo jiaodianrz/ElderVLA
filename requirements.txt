@@ -1,0 +1,52 @@
+# Habitat 3.0 (habitat-lab / habitat-baselines v0.3.0) Python 依赖
+# 适用环境：Python 3.9，Linux x86_64 + NVIDIA GPU（已验证：Ubuntu 24.04 / RTX A6000）
+#
+# ===== conda 前置依赖（无法/不建议用 pip 安装）=====
+# conda create -n habitat3 python=3.9 cmake=3.14.0
+# conda install -n habitat3 habitat-sim=0.3.0 withbullet headless \
+#   -c conda-forge -c aihabitat
+# 说明：服务器无显示器时应使用 headless build；需要 GLFW 交互窗口时去掉 headless。
+#
+# ===== habitat-lab 源码安装（v0.3.0，不入本仓库）=====
+# git clone -b v0.3.0 https://github.com/facebookresearch/habitat-lab.git
+# pip install -e habitat-lab/habitat-lab
+# pip install -e habitat-lab/habitat-baselines
+#
+# 然后执行：
+#   pip install -r requirements.txt
+
+# ----- habitat-lab 核心依赖 -----
+gym==0.23.0
+numpy==1.23.5
+numpy-quaternion==2023.0.4
+attrs==25.3.0
+opencv-python==4.11.0.86
+hydra-core==1.3.8
+omegaconf==2.3.1
+numba==0.59.1
+imageio==2.37.0
+imageio-ffmpeg==0.6.0
+scipy==1.13.1
+tqdm==4.67.1
+
+# ----- habitat-baselines 依赖（RL / IL / VER）-----
+torch==2.4.1
+torchvision==0.19.1
+moviepy==1.0.3
+protobuf==3.20.1
+tensorboard==2.8.0
+lmdb==3.0.0
+webdataset==0.1.40
+ifcfg==0.24
+faster-fifo==1.5.2
+threadpoolctl==3.7.0
+
+# ----- 数据下载脚本（scripts/）依赖 -----
+requests==2.32.5
+huggingface_hub==1.8.0
+
+# 说明：
+# - numpy 必须保持在 1.x，且 habitat-sim 0.3.0 要求 <1.24.0；
+# - moviepy 固定在 1.0.3（2.x 与旧版 numpy / habitat-baselines 不兼容）；
+# - torch 2.4.1 为 cu121 版本，PyPI 默认 Linux wheel 会附带 CUDA 12.1 运行库；
+# - habitat-sim==0.3.0 由 conda（aihabitat channel）安装，已包含在 conda 前置步骤中。

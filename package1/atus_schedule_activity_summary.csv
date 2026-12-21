@@ -1,0 +1,22 @@
+activity_id,label_en,label_zh,location,blacklist,support,rows,row_share_pct,persons,total_hours,time_share_pct,description
+sleep,sleep,睡眠,bedroom,False,ATUS direct,16833,12.064,7663,69676.55,37.856,C01 保留
+washing_up,washing_up,洗漱与个人护理,bathroom,False,ATUS direct,10153,7.276,5779,5193.433333333333,2.822,C02 统一为洗漱，默认发生在洗手间
+medication,medication,服药/健康自我管理,indoor_unspecified,False,ATUS proxy,909,0.651,632,536.1833333333333,0.291,C04 health-related self care 作为服药代理
+breakfast,breakfast,早餐,dining_room,False,ATUS time-split,4670,3.347,4271,2443.1666666666665,1.327,1101 按开始时间拆分；04:00-10:59
+lunch,lunch,午餐,dining_room,False,ATUS time-split,4659,3.339,4426,2788.05,1.515,1101 按开始时间拆分；11:00-15:59
+dinner,dinner,晚餐/夜间进食,dining_room,False,ATUS time-split,6324,4.532,5823,3930.9,2.136,1101 按开始时间拆分；16:00-03:59
+drinking,drinking,饮水,indoor_unspecified,False,expert rule only,0,0.0,0,0.0,0.0,ATUS 1101 无法拆分饮水，需专家规则或补充数据
+meal_preparation,meal_preparation,备餐,kitchen,False,ATUS detailed 020201,8429,6.041,4879,4329.433333333333,2.352,C06 拆分：厨房内食物准备
+plating_serving,plating_serving,摆盘上菜,kitchen_dining,False,ATUS detailed 020202,128,0.092,114,35.25,0.019,C06 拆分：厨房-餐厅交互
+kitchen_cleanup,kitchen_cleanup,餐后清理,kitchen_dining,False,ATUS detailed 020203,2493,1.787,1943,1141.45,0.62,C06 拆分：厨房-餐厅交互
+housework,housework,日常家务与清洁,indoor_unspecified,False,ATUS direct,5387,3.861,3149,5596.333333333333,3.041,C07 保留
+indoor_home_maintenance,indoor_home_maintenance,室内维护,indoor_unspecified,False,ATUS direct,459,0.329,357,761.7333333333333,0.414,C08 仅保留室内维护；室外/车辆/不确定服务入黑名单
+indoor_gardening,indoor_gardening,室内园艺,indoor_unspecified,False,ATUS direct/rule,1218,0.873,960,1959.8166666666666,1.065,C09 园艺服务按室内园艺处理
+pet_companionship,pet_companionship,宠物陪伴,indoor_unspecified,False,ATUS direct,3427,2.456,1644,1302.2333333333333,0.708,C10 动物与宠物归为宠物陪伴
+work_from_home,work_from_home,居家办公,indoor_unspecified,False,ATUS direct,9397,6.735,4221,20920.116666666665,11.366,C11+C14+C15 统一归类为居家办公
+watch_tv,watch_tv,看电视,living_room,False,ATUS direct,19074,13.67,7010,34547.01666666667,18.77,C19 统一归类为看电视
+exercise,exercise,体育锻炼,indoor_unspecified,False,ATUS direct,2197,1.575,1599,2374.85,1.29,C20 保留
+phone_call,phone_call,打电话,indoor_unspecified,False,ATUS direct,1420,1.018,1028,1044.95,0.568,C23 电话与远程联系；商店购物中的电话购物无法区分
+internet_use,internet_use,上网,indoor_unspecified,False,ATUS partial,20,0.014,17,32.81666666666667,0.018,C16 购物调研=0702→上网；网络购物无法从0701拆分
+outdoor_service,outdoor_service,外出服务,outdoor/off-scene,False,ATUS direct/conditional,31657,22.687,6250,16948.55,9.208,C10兽医、C16商店购物、C17就医、C18社交、C22室外志愿服务、C24出行（带二级标签）
+blacklist,blacklist,黑名单（不模拟）,not_simulated,True,excluded,10681,7.655,3867,8493.166666666666,4.614,C03/C12/C13/C21/C25、C08室外、C22室内志愿、等待等

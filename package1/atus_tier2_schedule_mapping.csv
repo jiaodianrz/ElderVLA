@@ -1,0 +1,100 @@
+TRTIER2_4D,tier1_code,nl_label,nl_label_zh,old_cluster_id,schedule_activity_id,schedule_activity_label_en,schedule_activity_label_zh,sub_label_en,sub_label_zh,split_rule,condition,note,status
+1203,12,Relaxing and Leisure,放松与休闲,C19,watch_tv,watch_tv,看电视,,,,,,keep
+0101,1,Sleeping,睡眠,C01,sleep,sleep,睡眠,,,,,,keep
+1101,11,Eating and Drinking,饮食,C05,breakfast|lunch|dinner,breakfast,早餐,,,by TUSTARTTIM: breakfast 04:00-10:59; lunch 11:00-15:59; dinner 16:00-03:59,,ATUS 未区分三餐/饮水，饮水和具体餐别需规则拆分,split/conditional
+0202,2,"Food and Drink Preparation, Presentation, and Clean-up",餐食准备、摆盘与清理,C06,meal_preparation|plating_serving|kitchen_cleanup,meal_preparation,备餐,,,by TRCODE: 020201→meal_preparation(kitchen); 020202→plating_serving(kitchen-dining); 020203→kitchen_cleanup(kitchen-dining),,C06 拆为三个行为,split/conditional
+0102,1,Grooming,个人修饰,C02,washing_up,washing_up,洗漱与个人护理,,,,,0805 个人护理服务按洗漱处理，默认洗手间,keep
+1807,18,Travel Related to Consumer Purchases,消费购物相关出行,C24,outdoor_service,outdoor_service,外出服务,consumer_purchases,消费购物,,,C24 出行按出行类别保留二级标签,keep
+0501,5,Working,工作,C14,work_from_home,work_from_home,居家办公,,,,,C11/C14/C15 统一居家办公,keep
+0201,2,Housework,家务清洁,C07,housework,housework,日常家务与清洁,,,,,,keep
+0301,3,Caring for and Helping Household Children,照顾和帮助家庭儿童,C12,blacklist,blacklist,黑名单（不模拟）,,,,,C12/C13 引入第三者,blacklist
+0701,7,"Shopping (store, telephone, internet)",购物（商店、电话、网络）,C16,outdoor_service,outdoor_service,外出服务,store_shopping,商店购物,ATUS 无渠道字段；0701 默认整体→outdoor_service/商店购物；电话购物/网络购物需外部规则拆分,,含 telephone/internet 购物，不可由 ATUS 直接区分,split/conditional
+0206,2,Animals and Pets,动物与宠物照料,C10,pet_companionship,pet_companionship,宠物陪伴,,,,,,keep
+1201,12,Socializing and Communicating,社交与交流,C18,outdoor_service,outdoor_service,外出服务,social,社交,,,C18 统一二级标签社交,keep
+1805,18,Travel Related to Work,工作相关出行,C24,outdoor_service,outdoor_service,外出服务,work,工作,,,C24 出行按出行类别保留二级标签,keep
+0209,2,Household Management,家庭管理,C11,work_from_home,work_from_home,居家办公,,,,,C11/C14/C15 统一居家办公,keep
+1812,18,"Travel Related to Socializing, Relaxing, and Leisure",社交放松休闲相关出行,C24,outdoor_service,outdoor_service,外出服务,social_leisure,社交休闲,,,C24 出行按出行类别保留二级标签,keep
+1811,18,Travel Related to Eating and Drinking,饮食相关出行,C24,outdoor_service,outdoor_service,外出服务,eating_drinking,饮食,,,C24 出行按出行类别保留二级标签,keep
+1301,13,"Participating in Sports, Exercise, or Recreation",参加体育、锻炼或娱乐活动,C20,exercise,exercise,体育锻炼,,,,,,keep
+1803,18,Travel Related to Caring for and Helping Household Members,照顾家庭成员相关出行,C24,outdoor_service,outdoor_service,外出服务,care_household_members,照顾家庭成员,,,C24 出行按出行类别保留二级标签,keep
+5001,50,Unable to Code,无法编码,C25,blacklist,blacklist,黑名单（不模拟）,,,,,C25 无法编码/未知,blacklist
+1601,16,Telephone Calls (to or from),电话沟通,C23,phone_call,phone_call,打电话,,,,,,keep
+0205,2,"Lawn, Garden, and Houseplants",草坪、花园与室内植物,C09,indoor_gardening,indoor_gardening,室内园艺,,,,,按室内园艺处理；原类别含室外草坪/水池，需在生成器中限制,keep
+1401,14,Religious or Spiritual Practices,宗教或灵性活动,C21,blacklist,blacklist,黑名单（不模拟）,,,,,C21 宗教活动不模拟,blacklist
+1804,18,Travel Related to Caring for and Helping Non-Household Members,照顾非家庭成员相关出行,C24,outdoor_service,outdoor_service,外出服务,care_nonhousehold_members,照顾非家庭成员,,,C24 出行按出行类别保留二级标签,keep
+1813,18,"Travel Related to Sports, Exercise, and Recreation",体育娱乐相关出行,C24,outdoor_service,outdoor_service,外出服务,sports_recreation,体育娱乐,,,C24 出行按出行类别保留二级标签,keep
+1802,18,Travel Related to Household Activities,家务相关出行,C24,outdoor_service,outdoor_service,外出服务,household_activities,家务,,,C24 出行按出行类别保留二级标签,keep
+0103,1,Health-Related Self Care,健康相关自我照护,C04,medication,medication,服药/健康自我管理,,,,,服药代理,keep
+1808,18,Travel Related to Using Professional and Personal Care Services,专业与个人护理服务相关出行,C24,outdoor_service,outdoor_service,外出服务,personal_care_services,个人护理服务,,,C24 出行按出行类别保留二级标签,keep
+0405,4,Helping Non-Household Adults,帮助非家庭成年人,C13,blacklist,blacklist,黑名单（不模拟）,,,,,C12/C13 引入第三者,blacklist
+1814,18,Travel Related to Religious or Spiritual Activities,宗教灵性活动相关出行,C24,outdoor_service,outdoor_service,外出服务,religious_spiritual,宗教灵性,,,C24 出行按出行类别保留二级标签,keep
+0401,4,Caring for and Helping Non-Household Children,照顾和帮助非家庭儿童,C12,blacklist,blacklist,黑名单（不模拟）,,,,,C12/C13 引入第三者,blacklist
+1899,18,"Traveling, n.e.c.",其他出行（未另分类）,C24,outdoor_service,outdoor_service,外出服务,other_travel,其他出行,,,C24 出行按出行类别保留二级标签,keep
+1815,18,Travel Related to Volunteering,志愿活动相关出行,C24,outdoor_service,outdoor_service,外出服务,volunteering,志愿服务,,,C24 出行按出行类别保留二级标签,keep
+0804,8,Medical and Care Services,医疗与护理服务,C17,outdoor_service,outdoor_service,外出服务,medical_care,就医与医疗护理,,,C17,keep
+0603,6,Research or Homework,研究或家庭作业,C15,work_from_home,work_from_home,居家办公,,,,,C11/C14/C15 统一居家办公,keep
+0203,2,"Interior Maintenance, Repair, and Decoration",室内维护、维修与装饰,C08,indoor_home_maintenance,indoor_home_maintenance,室内维护,,,,,仅室内维护,keep
+0304,3,Caring for Household Adults,照顾家庭成年人,C13,blacklist,blacklist,黑名单（不模拟）,,,,,C12/C13 引入第三者,blacklist
+0305,3,Helping Household Adults,帮助家庭成年人,C13,blacklist,blacklist,黑名单（不模拟）,,,,,C12/C13 引入第三者,blacklist
+0204,2,"Exterior Maintenance, Repair, and Decoration",室外维护、维修与装饰,C08,blacklist,blacklist,黑名单（不模拟）,,,,,C08 室外维护/车辆/非自做且无法确认室内，入黑名单,blacklist
+1806,18,Travel Related to Education,教育相关出行,C24,outdoor_service,outdoor_service,外出服务,education,教育,,,C24 出行按出行类别保留二级标签,keep
+1204,12,Arts and Entertainment (other than sports),艺术与娱乐（非体育）,C19,watch_tv,watch_tv,看电视,,,,,,keep
+1501,15,Administrative and Support Activities,行政与支持活动,C22,outdoor_service|blacklist,outdoor_service,外出服务,volunteering,志愿服务,by TEWHERE: if TEWHERE==1 (respondent home/yard)→blacklist; else→outdoor_service/志愿服务,,C22 按是否外出分流,split/conditional
+0207,2,Vehicles,车辆,C08,blacklist,blacklist,黑名单（不模拟）,,,,,C08 室外维护/车辆/非自做且无法确认室内，入黑名单,blacklist
+1502,15,Social Service and Care Activities (except medical),社会服务与照护活动（非医疗）,C22,outdoor_service|blacklist,outdoor_service,外出服务,volunteering,志愿服务,by TEWHERE: if TEWHERE==1 (respondent home/yard)→blacklist; else→outdoor_service/志愿服务,,C22 按是否外出分流,split/conditional
+0601,6,Taking Class,上课,C15,work_from_home,work_from_home,居家办公,,,,,C11/C14/C15 统一居家办公,keep
+1809,18,Travel Related to Using Household Services,家务服务相关出行,C24,outdoor_service,outdoor_service,外出服务,household_services,家政服务,,,C24 出行按出行类别保留二级标签,keep
+1202,12,Attending or Hosting Social Events,参加或举办社交活动,C18,outdoor_service,outdoor_service,外出服务,social,社交,,,C18 统一二级标签社交,keep
+1801,18,Travel Related to Personal Care,个人护理相关出行,C24,outdoor_service,outdoor_service,外出服务,personal_care,个人护理,,,C24 出行按出行类别保留二级标签,keep
+0208,2,"Appliances, Tools, and Toys",家电、工具与玩具,C08,indoor_home_maintenance,indoor_home_maintenance,室内维护,,,,,仅室内维护,keep
+1102,11,Waiting Associated with Eating and Drinking,饮食相关等待,C05,blacklist,blacklist,黑名单（不模拟）,,,,,饮食相关等待行为,blacklist
+0302,3,Activities Related to Household Children's Education,家庭儿童教育相关活动,C12,blacklist,blacklist,黑名单（不模拟）,,,,,C12/C13 引入第三者,blacklist
+1599,15,"Volunteer Activities, n.e.c.",其他志愿活动,C22,outdoor_service|blacklist,outdoor_service,外出服务,volunteering,志愿服务,by TEWHERE: if TEWHERE==1 (respondent home/yard)→blacklist; else→outdoor_service/志愿服务,,C22 按是否外出分流,split/conditional
+0805,8,Personal Care Services,个人护理服务,C02,washing_up,washing_up,洗漱与个人护理,,,,,0805 个人护理服务按洗漱处理，默认洗手间,keep
+0802,8,Financial Services and Banking,金融服务与银行,C11,work_from_home,work_from_home,居家办公,,,,,C11/C14/C15 统一居家办公,keep
+0404,4,Caring for Non-Household Adults,照顾非家庭成年人,C13,blacklist,blacklist,黑名单（不模拟）,,,,,C12/C13 引入第三者,blacklist
+0503,5,Other Income-Generating Activities,其他创收活动,C14,work_from_home,work_from_home,居家办公,,,,,C11/C14/C15 统一居家办公,keep
+0303,3,Activities Related to Household Children's Health,家庭儿童健康相关活动,C12,blacklist,blacklist,黑名单（不模拟）,,,,,C12/C13 引入第三者,blacklist
+1302,13,Attending Sports or Recreational Events,观看体育或娱乐赛事,C19,watch_tv,watch_tv,看电视,,,,,,keep
+0905,9,Vehicle Maintenance and Repair Services (not done by self),车辆保养维修服务（非自做）,C08,blacklist,blacklist,黑名单（不模拟）,,,,,C08 室外维护/车辆/非自做且无法确认室内，入黑名单,blacklist
+1504,15,Participating in Performance and Cultural Activities,参与演出与文化活动,C22,outdoor_service|blacklist,outdoor_service,外出服务,volunteering,志愿服务,by TEWHERE: if TEWHERE==1 (respondent home/yard)→blacklist; else→outdoor_service/志愿服务,,C22 按是否外出分流,split/conditional
+1505,15,"Attending Meetings, Conferences, and Training",参加会议、培训,C22,outdoor_service|blacklist,outdoor_service,外出服务,volunteering,志愿服务,by TEWHERE: if TEWHERE==1 (respondent home/yard)→blacklist; else→outdoor_service/志愿服务,,C22 按是否外出分流,split/conditional
+1810,18,Travel Related to Using Government Services and Civic Obligations,政府服务与公民义务相关出行,C24,outdoor_service,outdoor_service,外出服务,government_services,政府与公共事务,,,C24 出行按出行类别保留二级标签,keep
+0504,5,Job Search and Interviewing,求职与面试,C14,work_from_home,work_from_home,居家办公,,,,,C11/C14/C15 统一居家办公,keep
+1818,18,Security Procedures Related to Traveling,出行安检程序,C24,outdoor_service,outdoor_service,外出服务,travel_security,出行安检,,,C24 出行按出行类别保留二级标签,keep
+0902,9,"Home Maintenance, Repair, Decoration, and Construction (not done by self)",房屋维护、维修、装饰与施工（非自做）,C08,blacklist,blacklist,黑名单（不模拟）,,,,,C08 室外维护/车辆/非自做且无法确认室内，入黑名单,blacklist
+1816,18,Travel Related to Phone Calls,电话相关出行,C24,outdoor_service,outdoor_service,外出服务,telephone_calls,打电话,,,C24 出行按出行类别保留二级标签,keep
+1503,15,"Indoor and Outdoor Maintenance, Building, and Clean-Up Activities",室内外维护、建造与清理活动,C22,outdoor_service|blacklist,outdoor_service,外出服务,volunteering,志愿服务,by TEWHERE: if TEWHERE==1 (respondent home/yard)→blacklist; else→outdoor_service/志愿服务,,C22 按是否外出分流,split/conditional
+0903,9,Pet Services (not done by self and not veterinary care),宠物服务（非自做、非兽医）,C10,outdoor_service,outdoor_service,外出服务,pet_service,宠物服务,,,C10 宠物服务（非兽医）按外出服务处理,keep
+0807,8,Veterinary Services (excluding grooming),兽医服务（不含美容）,C10,outdoor_service,outdoor_service,外出服务,veterinary,兽医,,,C10 兽医服务→外出服务/兽医,keep
+1002,10,Civic Obligations and Participation,公民义务与参与,C11,work_from_home,work_from_home,居家办公,,,,,C11/C14/C15 统一居家办公,keep
+0901,9,Household Services (not done by self),家政服务（非自做）,C07,housework,housework,日常家务与清洁,,,,,,keep
+0702,7,Researching Purchases,购物调研,C16,internet_use,internet_use,上网,,,,,购物调研→上网,keep
+0806,8,Real Estate,房地产服务,C11,work_from_home,work_from_home,居家办公,,,,,C11/C14/C15 统一居家办公,keep
+0502,5,Work-Related Activities,工作相关活动,C14,work_from_home,work_from_home,居家办公,,,,,C11/C14/C15 统一居家办公,keep
+0104,1,Personal Activities,私人活动,C03,blacklist,blacklist,黑名单（不模拟）,,,,,C03 个人私密事务，难以模拟,blacklist
+1001,10,Using Government Services,使用政府服务,C11,work_from_home,work_from_home,居家办公,,,,,C11/C14/C15 统一居家办公,keep
+1205,12,"Waiting Associated with Socializing, Relaxing, and Leisure",社交放松休闲相关等待,C18,outdoor_service,outdoor_service,外出服务,social,社交,,,C18 统一二级标签社交,keep
+1003,10,Waiting Associated with Government Services or Civic Obligations,政府服务或公民义务相关等待,C11,work_from_home,work_from_home,居家办公,,,,,C11/C14/C15 统一居家办公,keep
+1303,13,"Waiting Associated with Sports, Exercise, and Recreation",体育娱乐相关等待,C20,exercise,exercise,体育锻炼,,,,,,keep
+0604,6,Registration or Administrative Activities,注册或行政事务,C15,work_from_home,work_from_home,居家办公,,,,,C11/C14/C15 统一居家办公,keep
+1506,15,Public Health and Safety Activities,公共卫生与安全活动,C22,outdoor_service|blacklist,outdoor_service,外出服务,volunteering,志愿服务,by TEWHERE: if TEWHERE==1 (respondent home/yard)→blacklist; else→outdoor_service/志愿服务,,C22 按是否外出分流,split/conditional
+0299,2,"Household Activities, n.e.c.",其他家务活动,C07,housework,housework,日常家务与清洁,,,,,,keep
+0699,6,"Education, n.e.c.",其他教育活动,C15,work_from_home,work_from_home,居家办公,,,,,C11/C14/C15 统一居家办公,keep
+0402,4,Activities Related to Non-Household Children's Education,非家庭儿童教育相关活动,C12,blacklist,blacklist,黑名单（不模拟）,,,,,C12/C13 引入第三者,blacklist
+0904,9,Lawn and Garden Services (not done by self),草坪花园服务（非自做）,C09,indoor_gardening,indoor_gardening,室内园艺,,,,,按室内园艺处理；原类别含室外草坪/水池，需在生成器中限制,keep
+0801,8,Childcare Services,托育服务,C12,blacklist,blacklist,黑名单（不模拟）,,,,,C12/C13 引入第三者,blacklist
+0602,6,Extracurricular School Activities (except sports),学校课外活动（非体育）,C15,work_from_home,work_from_home,居家办公,,,,,C11/C14/C15 统一居家办公,keep
+0403,4,Activities Related to Non-Household Children's Health,非家庭儿童健康相关活动,C12,blacklist,blacklist,黑名单（不模拟）,,,,,C12/C13 引入第三者,blacklist
+0803,8,Legal Services,法律服务,C11,work_from_home,work_from_home,居家办公,,,,,C11/C14/C15 统一居家办公,keep
+1508,15,Security Procedures Related to Volunteer Activities,志愿活动安检程序,C22,outdoor_service|blacklist,outdoor_service,外出服务,volunteering,志愿服务,by TEWHERE: if TEWHERE==1 (respondent home/yard)→blacklist; else→outdoor_service/志愿服务,,C22 按是否外出分流,split/conditional
+1507,15,Waiting Associated with Volunteer Activities,志愿活动相关等待,C22,outdoor_service|blacklist,outdoor_service,外出服务,volunteering,志愿服务,by TEWHERE: if TEWHERE==1 (respondent home/yard)→blacklist; else→outdoor_service/志愿服务,,C22 按是否外出分流,split/conditional
+0499,4,"Caring for and Helping Non-Household Members, n.e.c.",其他照顾和帮助非家庭成员,C13,blacklist,blacklist,黑名单（不模拟）,,,,,C12/C13 引入第三者,blacklist
+1299,12,"Socializing, Relaxing, and Leisure, n.e.c.",其他社交放松休闲,C18,outdoor_service,outdoor_service,外出服务,social,社交,,,C18 统一二级标签社交,keep
+0599,5,"Work and Work-Related Activities, n.e.c.",其他工作及相关活动,C14,work_from_home,work_from_home,居家办公,,,,,C11/C14/C15 统一居家办公,keep
+0199,1,"Personal Care, n.e.c.",其他个人护理,C03,blacklist,blacklist,黑名单（不模拟）,,,,,C03 个人私密事务，难以模拟,blacklist
+0105,1,Personal Care Emergencies,个人护理紧急事件,C03,blacklist,blacklist,黑名单（不模拟）,,,,,C03 个人私密事务，难以模拟,blacklist
+5099,50,"Data codes, n.e.c.",其他数据编码,C25,blacklist,blacklist,黑名单（不模拟）,,,,,C25 无法编码/未知,blacklist
+0899,8,"Professional and Personal Services, n.e.c.",其他专业与个人服务,C11,work_from_home,work_from_home,居家办公,,,,,C11/C14/C15 统一居家办公,keep
+1602,16,Waiting Associated with Telephone Calls,电话相关等待,C23,phone_call,phone_call,打电话,,,,,,keep
+0399,3,"Caring for and Helping Household Members, n.e.c.",其他照顾家庭成员,C13,blacklist,blacklist,黑名单（不模拟）,,,,,C12/C13 引入第三者,blacklist

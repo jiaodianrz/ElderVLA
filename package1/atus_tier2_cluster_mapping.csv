@@ -1,0 +1,100 @@
+TRTIER2_4D,tier1_code,tier1_label,nl_label,nl_label_zh,cluster_id,cluster_label_en,cluster_label_zh,mapping_note
+0101,01,Personal Care,Sleeping,睡眠,C01,sleep,睡眠,夜间睡眠、失眠、未另分类睡眠
+0102,01,Personal Care,Grooming,个人修饰,C02,hygiene_grooming,洗漱与个人修饰,洗漱、穿衣、修饰及个人护理服务
+0805,08,Professional and Personal Care Services,Personal Care Services,个人护理服务,C02,hygiene_grooming,洗漱与个人修饰,洗漱、穿衣、修饰及个人护理服务
+0104,01,Personal Care,Personal Activities,私人活动,C03,personal_other,个人私密事务及其他个人护理,私人活动、个人紧急事件、其他个人护理
+0199,01,Personal Care,"Personal Care, n.e.c.",其他个人护理,C03,personal_other,个人私密事务及其他个人护理,私人活动、个人紧急事件、其他个人护理
+0105,01,Personal Care,Personal Care Emergencies,个人护理紧急事件,C03,personal_other,个人私密事务及其他个人护理,私人活动、个人紧急事件、其他个人护理
+0103,01,Personal Care,Health-Related Self Care,健康相关自我照护,C04,health_selfcare,健康自我管理（含服药代理）,健康相关自我照护；ATUS 无独立服药/如厕类别，服药仅可作代理
+1101,11,Eating and Drinking,Eating and Drinking,饮食,C05,eating_drinking,进餐与饮水,进餐、饮水及饮食相关等待
+1102,11,Eating and Drinking,Waiting Associated with Eating and Drinking,饮食相关等待,C05,eating_drinking,进餐与饮水,进餐、饮水及饮食相关等待
+0202,02,Household Activities,"Food and Drink Preparation, Presentation, and Clean-up",餐食准备、摆盘与清理,C06,meal_preparation,备餐与餐后清理,食物准备、摆盘、厨房清理
+0201,02,Household Activities,Housework,家务清洁,C07,housework,日常家务与清洁,室内清洁、洗衣、收纳、其他家务及家政服务
+0901,09,Household Services,Household Services (not done by self),家政服务（非自做）,C07,housework,日常家务与清洁,室内清洁、洗衣、收纳、其他家务及家政服务
+0299,02,Household Activities,"Household Activities, n.e.c.",其他家务活动,C07,housework,日常家务与清洁,室内清洁、洗衣、收纳、其他家务及家政服务
+0203,02,Household Activities,"Interior Maintenance, Repair, and Decoration",室内维护、维修与装饰,C08,home_maintenance,房屋车辆设备维护,室内外维护维修、车辆、家电工具、相关服务
+0204,02,Household Activities,"Exterior Maintenance, Repair, and Decoration",室外维护、维修与装饰,C08,home_maintenance,房屋车辆设备维护,室内外维护维修、车辆、家电工具、相关服务
+0207,02,Household Activities,Vehicles,车辆,C08,home_maintenance,房屋车辆设备维护,室内外维护维修、车辆、家电工具、相关服务
+0208,02,Household Activities,"Appliances, Tools, and Toys",家电、工具与玩具,C08,home_maintenance,房屋车辆设备维护,室内外维护维修、车辆、家电工具、相关服务
+0905,09,Household Services,Vehicle Maintenance and Repair Services (not done by self),车辆保养维修服务（非自做）,C08,home_maintenance,房屋车辆设备维护,室内外维护维修、车辆、家电工具、相关服务
+0902,09,Household Services,"Home Maintenance, Repair, Decoration, and Construction (not done by self)",房屋维护、维修、装饰与施工（非自做）,C08,home_maintenance,房屋车辆设备维护,室内外维护维修、车辆、家电工具、相关服务
+0205,02,Household Activities,"Lawn, Garden, and Houseplants",草坪、花园与室内植物,C09,gardening,园艺与植物照料,草坪、花园、室内植物及相关服务
+0904,09,Household Services,Lawn and Garden Services (not done by self),草坪花园服务（非自做）,C09,gardening,园艺与植物照料,草坪、花园、室内植物及相关服务
+0206,02,Household Activities,Animals and Pets,动物与宠物照料,C10,pet_care,宠物照料,宠物日常照护、宠物服务与兽医服务
+0903,09,Household Services,Pet Services (not done by self and not veterinary care),宠物服务（非自做、非兽医）,C10,pet_care,宠物照料,宠物日常照护、宠物服务与兽医服务
+0807,08,Professional and Personal Care Services,Veterinary Services (excluding grooming),兽医服务（不含美容）,C10,pet_care,宠物照料,宠物日常照护、宠物服务与兽医服务
+0209,02,Household Activities,Household Management,家庭管理,C11,household_management,家庭、财务与公共事务办理,家庭管理、银行金融、法律、房地产、政府服务与公民义务
+0802,08,Professional and Personal Care Services,Financial Services and Banking,金融服务与银行,C11,household_management,家庭、财务与公共事务办理,家庭管理、银行金融、法律、房地产、政府服务与公民义务
+1002,10,Government Services and Civic Obligations,Civic Obligations and Participation,公民义务与参与,C11,household_management,家庭、财务与公共事务办理,家庭管理、银行金融、法律、房地产、政府服务与公民义务
+0806,08,Professional and Personal Care Services,Real Estate,房地产服务,C11,household_management,家庭、财务与公共事务办理,家庭管理、银行金融、法律、房地产、政府服务与公民义务
+1001,10,Government Services and Civic Obligations,Using Government Services,使用政府服务,C11,household_management,家庭、财务与公共事务办理,家庭管理、银行金融、法律、房地产、政府服务与公民义务
+1003,10,Government Services and Civic Obligations,Waiting Associated with Government Services or Civic Obligations,政府服务或公民义务相关等待,C11,household_management,家庭、财务与公共事务办理,家庭管理、银行金融、法律、房地产、政府服务与公民义务
+0803,08,Professional and Personal Care Services,Legal Services,法律服务,C11,household_management,家庭、财务与公共事务办理,家庭管理、银行金融、法律、房地产、政府服务与公民义务
+0899,08,Professional and Personal Care Services,"Professional and Personal Services, n.e.c.",其他专业与个人服务,C11,household_management,家庭、财务与公共事务办理,家庭管理、银行金融、法律、房地产、政府服务与公民义务
+0301,03,Caring for and Helping Household Members,Caring for and Helping Household Children,照顾和帮助家庭儿童,C12,childcare,照看儿童/孙辈,照顾和帮助家庭及非家庭儿童、儿童教育与健康、托育服务
+0401,04,Caring for and Helping Non-Household Members,Caring for and Helping Non-Household Children,照顾和帮助非家庭儿童,C12,childcare,照看儿童/孙辈,照顾和帮助家庭及非家庭儿童、儿童教育与健康、托育服务
+0302,03,Caring for and Helping Household Members,Activities Related to Household Children's Education,家庭儿童教育相关活动,C12,childcare,照看儿童/孙辈,照顾和帮助家庭及非家庭儿童、儿童教育与健康、托育服务
+0303,03,Caring for and Helping Household Members,Activities Related to Household Children's Health,家庭儿童健康相关活动,C12,childcare,照看儿童/孙辈,照顾和帮助家庭及非家庭儿童、儿童教育与健康、托育服务
+0402,04,Caring for and Helping Non-Household Members,Activities Related to Non-Household Children's Education,非家庭儿童教育相关活动,C12,childcare,照看儿童/孙辈,照顾和帮助家庭及非家庭儿童、儿童教育与健康、托育服务
+0801,08,Professional and Personal Care Services,Childcare Services,托育服务,C12,childcare,照看儿童/孙辈,照顾和帮助家庭及非家庭儿童、儿童教育与健康、托育服务
+0403,04,Caring for and Helping Non-Household Members,Activities Related to Non-Household Children's Health,非家庭儿童健康相关活动,C12,childcare,照看儿童/孙辈,照顾和帮助家庭及非家庭儿童、儿童教育与健康、托育服务
+0405,04,Caring for and Helping Non-Household Members,Helping Non-Household Adults,帮助非家庭成年人,C13,adult_care,照看/帮助成年人,照顾和帮助家庭及非家庭成年人、其他照护
+0304,03,Caring for and Helping Household Members,Caring for Household Adults,照顾家庭成年人,C13,adult_care,照看/帮助成年人,照顾和帮助家庭及非家庭成年人、其他照护
+0305,03,Caring for and Helping Household Members,Helping Household Adults,帮助家庭成年人,C13,adult_care,照看/帮助成年人,照顾和帮助家庭及非家庭成年人、其他照护
+0404,04,Caring for and Helping Non-Household Members,Caring for Non-Household Adults,照顾非家庭成年人,C13,adult_care,照看/帮助成年人,照顾和帮助家庭及非家庭成年人、其他照护
+0499,04,Caring for and Helping Non-Household Members,"Caring for and Helping Non-Household Members, n.e.c.",其他照顾和帮助非家庭成员,C13,adult_care,照看/帮助成年人,照顾和帮助家庭及非家庭成年人、其他照护
+0399,03,Caring for and Helping Household Members,"Caring for and Helping Household Members, n.e.c.",其他照顾家庭成员,C13,adult_care,照看/帮助成年人,照顾和帮助家庭及非家庭成年人、其他照护
+0501,05,Work and Work-Related Activities,Working,工作,C14,work_income,工作与创收,工作、工作相关活动、创收、求职面试
+0503,05,Work and Work-Related Activities,Other Income-Generating Activities,其他创收活动,C14,work_income,工作与创收,工作、工作相关活动、创收、求职面试
+0504,05,Work and Work-Related Activities,Job Search and Interviewing,求职与面试,C14,work_income,工作与创收,工作、工作相关活动、创收、求职面试
+0502,05,Work and Work-Related Activities,Work-Related Activities,工作相关活动,C14,work_income,工作与创收,工作、工作相关活动、创收、求职面试
+0599,05,Work and Work-Related Activities,"Work and Work-Related Activities, n.e.c.",其他工作及相关活动,C14,work_income,工作与创收,工作、工作相关活动、创收、求职面试
+0603,06,Educational Activities,Research or Homework,研究或家庭作业,C15,education,学习与培训,上课、课外活动、研究或作业、注册行政及其他教育
+0601,06,Educational Activities,Taking Class,上课,C15,education,学习与培训,上课、课外活动、研究或作业、注册行政及其他教育
+0604,06,Educational Activities,Registration or Administrative Activities,注册或行政事务,C15,education,学习与培训,上课、课外活动、研究或作业、注册行政及其他教育
+0699,06,Educational Activities,"Education, n.e.c.",其他教育活动,C15,education,学习与培训,上课、课外活动、研究或作业、注册行政及其他教育
+0602,06,Educational Activities,Extracurricular School Activities (except sports),学校课外活动（非体育）,C15,education,学习与培训,上课、课外活动、研究或作业、注册行政及其他教育
+0701,07,Consumer Purchases,"Shopping (store, telephone, internet)",购物（商店、电话、网络）,C16,shopping,购物与采购,商店/电话/网络购物、购物调研
+0702,07,Consumer Purchases,Researching Purchases,购物调研,C16,shopping,购物与采购,商店/电话/网络购物、购物调研
+0804,08,Professional and Personal Care Services,Medical and Care Services,医疗与护理服务,C17,medical_services,就医与医疗护理服务,医疗与护理服务
+1201,12,"Socializing, Relaxing, and Leisure",Socializing and Communicating,社交与交流,C18,social,社交与走亲访友,社交交流、参加/举办社交活动、相关等待及其他社交
+1202,12,"Socializing, Relaxing, and Leisure",Attending or Hosting Social Events,参加或举办社交活动,C18,social,社交与走亲访友,社交交流、参加/举办社交活动、相关等待及其他社交
+1205,12,"Socializing, Relaxing, and Leisure","Waiting Associated with Socializing, Relaxing, and Leisure",社交放松休闲相关等待,C18,social,社交与走亲访友,社交交流、参加/举办社交活动、相关等待及其他社交
+1299,12,"Socializing, Relaxing, and Leisure","Socializing, Relaxing, and Leisure, n.e.c.",其他社交放松休闲,C18,social,社交与走亲访友,社交交流、参加/举办社交活动、相关等待及其他社交
+1203,12,"Socializing, Relaxing, and Leisure",Relaxing and Leisure,放松与休闲,C19,leisure_relax,休闲放松与文体娱乐,放松休闲、艺术娱乐、观看体育或娱乐赛事
+1204,12,"Socializing, Relaxing, and Leisure",Arts and Entertainment (other than sports),艺术与娱乐（非体育）,C19,leisure_relax,休闲放松与文体娱乐,放松休闲、艺术娱乐、观看体育或娱乐赛事
+1302,13,"Sports, Exercise, and Recreation",Attending Sports or Recreational Events,观看体育或娱乐赛事,C19,leisure_relax,休闲放松与文体娱乐,放松休闲、艺术娱乐、观看体育或娱乐赛事
+1301,13,"Sports, Exercise, and Recreation","Participating in Sports, Exercise, or Recreation",参加体育、锻炼或娱乐活动,C20,exercise,体育锻炼,参加体育/锻炼/娱乐活动及等待
+1303,13,"Sports, Exercise, and Recreation","Waiting Associated with Sports, Exercise, and Recreation",体育娱乐相关等待,C20,exercise,体育锻炼,参加体育/锻炼/娱乐活动及等待
+1401,14,Religious and Spiritual Activities,Religious or Spiritual Practices,宗教或灵性活动,C21,religious,宗教与灵性活动,宗教或灵性实践
+1501,15,Volunteer Activities,Administrative and Support Activities,行政与支持活动,C22,volunteer_community,志愿服务与社区参与,行政支持、社会服务、文化表演、会议培训、公共安全等志愿活动
+1502,15,Volunteer Activities,Social Service and Care Activities (except medical),社会服务与照护活动（非医疗）,C22,volunteer_community,志愿服务与社区参与,行政支持、社会服务、文化表演、会议培训、公共安全等志愿活动
+1599,15,Volunteer Activities,"Volunteer Activities, n.e.c.",其他志愿活动,C22,volunteer_community,志愿服务与社区参与,行政支持、社会服务、文化表演、会议培训、公共安全等志愿活动
+1504,15,Volunteer Activities,Participating in Performance and Cultural Activities,参与演出与文化活动,C22,volunteer_community,志愿服务与社区参与,行政支持、社会服务、文化表演、会议培训、公共安全等志愿活动
+1505,15,Volunteer Activities,"Attending Meetings, Conferences, and Training",参加会议、培训,C22,volunteer_community,志愿服务与社区参与,行政支持、社会服务、文化表演、会议培训、公共安全等志愿活动
+1503,15,Volunteer Activities,"Indoor and Outdoor Maintenance, Building, and Clean-Up Activities",室内外维护、建造与清理活动,C22,volunteer_community,志愿服务与社区参与,行政支持、社会服务、文化表演、会议培训、公共安全等志愿活动
+1506,15,Volunteer Activities,Public Health and Safety Activities,公共卫生与安全活动,C22,volunteer_community,志愿服务与社区参与,行政支持、社会服务、文化表演、会议培训、公共安全等志愿活动
+1508,15,Volunteer Activities,Security Procedures Related to Volunteer Activities,志愿活动安检程序,C22,volunteer_community,志愿服务与社区参与,行政支持、社会服务、文化表演、会议培训、公共安全等志愿活动
+1507,15,Volunteer Activities,Waiting Associated with Volunteer Activities,志愿活动相关等待,C22,volunteer_community,志愿服务与社区参与,行政支持、社会服务、文化表演、会议培训、公共安全等志愿活动
+1601,16,Telephone Calls,Telephone Calls (to or from),电话沟通,C23,phone_online,电话与远程联系,电话沟通及等待
+1602,16,Telephone Calls,Waiting Associated with Telephone Calls,电话相关等待,C23,phone_online,电话与远程联系,电话沟通及等待
+1807,18,Traveling,Travel Related to Consumer Purchases,消费购物相关出行,C24,travel_mobility,出行与交通,各类目的出行、交通及出行安检
+1805,18,Traveling,Travel Related to Work,工作相关出行,C24,travel_mobility,出行与交通,各类目的出行、交通及出行安检
+1812,18,Traveling,"Travel Related to Socializing, Relaxing, and Leisure",社交放松休闲相关出行,C24,travel_mobility,出行与交通,各类目的出行、交通及出行安检
+1811,18,Traveling,Travel Related to Eating and Drinking,饮食相关出行,C24,travel_mobility,出行与交通,各类目的出行、交通及出行安检
+1803,18,Traveling,Travel Related to Caring for and Helping Household Members,照顾家庭成员相关出行,C24,travel_mobility,出行与交通,各类目的出行、交通及出行安检
+1804,18,Traveling,Travel Related to Caring for and Helping Non-Household Members,照顾非家庭成员相关出行,C24,travel_mobility,出行与交通,各类目的出行、交通及出行安检
+1813,18,Traveling,"Travel Related to Sports, Exercise, and Recreation",体育娱乐相关出行,C24,travel_mobility,出行与交通,各类目的出行、交通及出行安检
+1802,18,Traveling,Travel Related to Household Activities,家务相关出行,C24,travel_mobility,出行与交通,各类目的出行、交通及出行安检
+1808,18,Traveling,Travel Related to Using Professional and Personal Care Services,专业与个人护理服务相关出行,C24,travel_mobility,出行与交通,各类目的出行、交通及出行安检
+1814,18,Traveling,Travel Related to Religious or Spiritual Activities,宗教灵性活动相关出行,C24,travel_mobility,出行与交通,各类目的出行、交通及出行安检
+1899,18,Traveling,"Traveling, n.e.c.",其他出行（未另分类）,C24,travel_mobility,出行与交通,各类目的出行、交通及出行安检
+1815,18,Traveling,Travel Related to Volunteering,志愿活动相关出行,C24,travel_mobility,出行与交通,各类目的出行、交通及出行安检
+1806,18,Traveling,Travel Related to Education,教育相关出行,C24,travel_mobility,出行与交通,各类目的出行、交通及出行安检
+1809,18,Traveling,Travel Related to Using Household Services,家务服务相关出行,C24,travel_mobility,出行与交通,各类目的出行、交通及出行安检
+1801,18,Traveling,Travel Related to Personal Care,个人护理相关出行,C24,travel_mobility,出行与交通,各类目的出行、交通及出行安检
+1810,18,Traveling,Travel Related to Using Government Services and Civic Obligations,政府服务与公民义务相关出行,C24,travel_mobility,出行与交通,各类目的出行、交通及出行安检
+1818,18,Traveling,Security Procedures Related to Traveling,出行安检程序,C24,travel_mobility,出行与交通,各类目的出行、交通及出行安检
+1816,18,Traveling,Travel Related to Phone Calls,电话相关出行,C24,travel_mobility,出行与交通,各类目的出行、交通及出行安检
+5001,50,Data Codes,Unable to Code,无法编码,C25,unknown,无法编码/未知,ATUS 数据编码，不得自动归为睡眠或休息
+5099,50,Data Codes,"Data codes, n.e.c.",其他数据编码,C25,unknown,无法编码/未知,ATUS 数据编码，不得自动归为睡眠或休息

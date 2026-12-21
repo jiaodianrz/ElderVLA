@@ -1,0 +1,100 @@
+TRTIER2,TRTIER2_4D,tier1_code,tier1_label,nl_label,nl_label_zh,rows,persons,total_hours,row_share_pct,time_share_pct
+1203,1203,12,"Socializing, Relaxing, and Leisure",Relaxing and Leisure,放松与休闲,18749,6965,33786.88333333333,13.437,18.357
+101,0101,01,Personal Care,Sleeping,睡眠,16833,7663,69676.55,12.064,37.856
+1101,1101,11,Eating and Drinking,Eating and Drinking,饮食,15653,7380,9162.116666666669,11.218,4.978
+202,0202,02,Household Activities,"Food and Drink Preparation, Presentation, and Clean-up",餐食准备、摆盘与清理,11050,5124,5506.133333333333,7.919,2.992
+102,0102,01,Personal Care,Grooming,个人修饰,10025,5759,5023.483333333334,7.185,2.729
+1807,1807,18,Traveling,Travel Related to Consumer Purchases,消费购物相关出行,6392,2744,1785.3,4.581,0.97
+501,0501,05,Work and Work-Related Activities,Working,工作,5401,2405,17331.833333333332,3.871,9.417
+201,0201,02,Household Activities,Housework,家务清洁,5357,3133,5570.5,3.839,3.027
+301,0301,03,Caring for and Helping Household Members,Caring for and Helping Household Children,照顾和帮助家庭儿童,4787,1249,2615.8,3.431,1.421
+701,0701,07,Consumer Purchases,"Shopping (store, telephone, internet)",购物（商店、电话、网络）,4524,2904,2597.55,3.242,1.411
+206,0206,02,Household Activities,Animals and Pets,动物与宠物照料,3427,1644,1302.2333333333331,2.456,0.708
+1201,1201,12,"Socializing, Relaxing, and Leisure",Socializing and Communicating,社交与交流,3286,2298,4556.133333333333,2.355,2.475
+1805,1805,18,Traveling,Travel Related to Work,工作相关出行,3107,1627,1288.7666666666669,2.227,0.7
+209,0209,02,Household Activities,Household Management,家庭管理,3004,1980,1859.55,2.153,1.01
+1812,1812,18,Traveling,"Travel Related to Socializing, Relaxing, and Leisure",社交放松休闲相关出行,2705,1544,1096.3333333333333,1.939,0.596
+1811,1811,18,Traveling,Travel Related to Eating and Drinking,饮食相关出行,2255,1438,872.4833333333333,1.616,0.474
+1301,1301,13,"Sports, Exercise, and Recreation","Participating in Sports, Exercise, or Recreation",参加体育、锻炼或娱乐活动,2187,1597,2369.766666666667,1.567,1.288
+1803,1803,18,Traveling,Travel Related to Caring for and Helping Household Members,照顾家庭成员相关出行,1849,705,530.85,1.325,0.288
+5001,5001,50,Data Codes,Unable to Code,无法编码,1489,1218,1308.85,1.067,0.711
+1601,1601,16,Telephone Calls,Telephone Calls (to or from),电话沟通,1419,1027,1042.95,1.017,0.567
+205,0205,02,Household Activities,"Lawn, Garden, and Houseplants",草坪、花园与室内植物,1212,955,1954.7333333333331,0.869,1.062
+1401,1401,14,Religious and Spiritual Activities,Religious or Spiritual Practices,宗教或灵性活动,1177,858,1411.7833333333333,0.844,0.767
+1804,1804,18,Traveling,Travel Related to Caring for and Helping Non-Household Members,照顾非家庭成员相关出行,1112,527,361.4666666666666,0.797,0.196
+1813,1813,18,Traveling,"Travel Related to Sports, Exercise, and Recreation",体育娱乐相关出行,1052,644,319.8833333333333,0.754,0.174
+1802,1802,18,Traveling,Travel Related to Household Activities,家务相关出行,1020,621,379.3,0.731,0.206
+103,0103,01,Personal Care,Health-Related Self Care,健康相关自我照护,909,632,536.1833333333333,0.651,0.291
+1808,1808,18,Traveling,Travel Related to Using Professional and Personal Care Services,专业与个人护理服务相关出行,756,466,284.3666666666667,0.542,0.155
+405,0405,04,Caring for and Helping Non-Household Members,Helping Non-Household Adults,帮助非家庭成年人,674,435,437.7166666666666,0.483,0.238
+1814,1814,18,Traveling,Travel Related to Religious or Spiritual Activities,宗教灵性活动相关出行,672,427,217.66666666666663,0.482,0.118
+401,0401,04,Caring for and Helping Non-Household Members,Caring for and Helping Non-Household Children,照顾和帮助非家庭儿童,532,253,558.0,0.381,0.303
+1899,1899,18,Traveling,"Traveling, n.e.c.",其他出行（未另分类）,532,264,417.76666666666665,0.381,0.227
+1815,1815,18,Traveling,Travel Related to Volunteering,志愿活动相关出行,483,279,132.05,0.346,0.072
+804,0804,08,Professional and Personal Care Services,Medical and Care Services,医疗与护理服务,366,261,384.6,0.262,0.209
+603,0603,06,Educational Activities,Research or Homework,研究或家庭作业,358,236,697.6333333333333,0.257,0.379
+203,0203,02,Household Activities,"Interior Maintenance, Repair, and Decoration",室内维护、维修与装饰,319,246,600.55,0.229,0.326
+304,0304,03,Caring for and Helping Household Members,Caring for Household Adults,照顾家庭成年人,308,161,246.4833333333333,0.221,0.134
+305,0305,03,Caring for and Helping Household Members,Helping Household Adults,帮助家庭成年人,277,215,92.98333333333332,0.199,0.051
+204,0204,02,Household Activities,"Exterior Maintenance, Repair, and Decoration",室外维护、维修与装饰,271,217,579.5666666666667,0.194,0.315
+1806,1806,18,Traveling,Travel Related to Education,教育相关出行,251,116,68.56666666666666,0.18,0.037
+1204,1204,12,"Socializing, Relaxing, and Leisure",Arts and Entertainment (other than sports),艺术与娱乐（非体育）,240,203,546.1166666666667,0.172,0.297
+1501,1501,15,Volunteer Activities,Administrative and Support Activities,行政与支持活动,230,160,270.8333333333333,0.165,0.147
+207,0207,02,Household Activities,Vehicles,车辆,223,176,296.06666666666666,0.16,0.161
+1502,1502,15,Volunteer Activities,Social Service and Care Activities (except medical),社会服务与照护活动（非医疗）,213,143,307.2,0.153,0.167
+601,0601,06,Educational Activities,Taking Class,上课,208,126,553.7833333333333,0.149,0.301
+1809,1809,18,Traveling,Travel Related to Using Household Services,家务服务相关出行,201,112,60.28333333333333,0.144,0.033
+1202,1202,12,"Socializing, Relaxing, and Leisure",Attending or Hosting Social Events,参加或举办社交活动,195,183,608.0833333333334,0.14,0.33
+1801,1801,18,Traveling,Travel Related to Personal Care,个人护理相关出行,174,135,104.66666666666669,0.125,0.057
+208,0208,02,Household Activities,"Appliances, Tools, and Toys",家电、工具与玩具,140,120,161.18333333333334,0.1,0.088
+1102,1102,11,Eating and Drinking,Waiting Associated with Eating and Drinking,饮食相关等待,134,120,50.03333333333333,0.096,0.027
+302,0302,03,Caring for and Helping Household Members,Activities Related to Household Children's Education,家庭儿童教育相关活动,134,118,150.48333333333332,0.096,0.082
+1599,1599,15,Volunteer Activities,"Volunteer Activities, n.e.c.",其他志愿活动,133,102,277.4,0.095,0.151
+805,0805,08,Professional and Personal Care Services,Personal Care Services,个人护理服务,128,114,169.95,0.092,0.092
+802,0802,08,Professional and Personal Care Services,Financial Services and Banking,金融服务与银行,126,120,46.36666666666667,0.09,0.025
+404,0404,04,Caring for and Helping Non-Household Members,Caring for Non-Household Adults,照顾非家庭成年人,121,71,117.96666666666668,0.087,0.064
+503,0503,05,Work and Work-Related Activities,Other Income-Generating Activities,其他创收活动,117,57,180.66666666666663,0.084,0.098
+303,0303,03,Caring for and Helping Household Members,Activities Related to Household Children's Health,家庭儿童健康相关活动,98,57,70.43333333333334,0.07,0.038
+1302,1302,13,"Sports, Exercise, and Recreation",Attending Sports or Recreational Events,观看体育或娱乐赛事,85,78,214.01666666666668,0.061,0.116
+905,0905,09,Household Services,Vehicle Maintenance and Repair Services (not done by self),车辆保养维修服务（非自做）,81,73,53.766666666666666,0.058,0.029
+1504,1504,15,Volunteer Activities,Participating in Performance and Cultural Activities,参与演出与文化活动,73,53,127.63333333333334,0.052,0.069
+1505,1505,15,Volunteer Activities,"Attending Meetings, Conferences, and Training",参加会议、培训,73,64,122.41666666666669,0.052,0.067
+1810,1810,18,Traveling,Travel Related to Using Government Services and Civic Obligations,政府服务与公民义务相关出行,61,37,18.716666666666665,0.044,0.01
+504,0504,05,Work and Work-Related Activities,Job Search and Interviewing,求职与面试,61,46,136.38333333333333,0.044,0.074
+1818,1818,18,Traveling,Security Procedures Related to Traveling,出行安检程序,53,31,34.45,0.038,0.019
+902,0902,09,Household Services,"Home Maintenance, Repair, Decoration, and Construction (not done by self)",房屋维护、维修、装饰与施工（非自做）,47,32,62.91666666666666,0.034,0.034
+1816,1816,18,Traveling,Travel Related to Phone Calls,电话相关出行,41,33,10.966666666666669,0.029,0.006
+1503,1503,15,Volunteer Activities,"Indoor and Outdoor Maintenance, Building, and Clean-Up Activities",室内外维护、建造与清理活动,38,29,42.23333333333333,0.027,0.023
+903,0903,09,Household Services,Pet Services (not done by self and not veterinary care),宠物服务（非自做、非兽医）,33,20,5.166666666666667,0.024,0.003
+807,0807,08,Professional and Personal Care Services,Veterinary Services (excluding grooming),兽医服务（不含美容）,31,21,27.03333333333333,0.022,0.015
+1002,1002,10,Government Services and Civic Obligations,Civic Obligations and Participation,公民义务与参与,25,22,19.83333333333333,0.018,0.011
+901,0901,09,Household Services,Household Services (not done by self),家政服务（非自做）,20,20,7.266666666666667,0.014,0.004
+702,0702,07,Consumer Purchases,Researching Purchases,购物调研,20,17,32.81666666666667,0.014,0.018
+806,0806,08,Professional and Personal Care Services,Real Estate,房地产服务,19,15,13.133333333333333,0.014,0.007
+502,0502,05,Work and Work-Related Activities,Work-Related Activities,工作相关活动,19,11,16.333333333333332,0.014,0.009
+104,0104,01,Personal Care,Personal Activities,私人活动,19,19,16.966666666666665,0.014,0.009
+1001,1001,10,Government Services and Civic Obligations,Using Government Services,使用政府服务,18,18,14.966666666666669,0.013,0.008
+1205,1205,12,"Socializing, Relaxing, and Leisure","Waiting Associated with Socializing, Relaxing, and Leisure",社交放松休闲相关等待,13,13,8.416666666666666,0.009,0.005
+1003,1003,10,Government Services and Civic Obligations,Waiting Associated with Government Services or Civic Obligations,政府服务或公民义务相关等待,11,9,4.866666666666666,0.008,0.003
+1303,1303,13,"Sports, Exercise, and Recreation","Waiting Associated with Sports, Exercise, and Recreation",体育娱乐相关等待,10,9,5.083333333333333,0.007,0.003
+604,0604,06,Educational Activities,Registration or Administrative Activities,注册或行政事务,10,9,22.416666666666668,0.007,0.012
+1506,1506,15,Volunteer Activities,Public Health and Safety Activities,公共卫生与安全活动,10,7,14.5,0.007,0.008
+299,0299,02,Household Activities,"Household Activities, n.e.c.",其他家务活动,10,9,18.566666666666663,0.007,0.01
+699,0699,06,Educational Activities,"Education, n.e.c.",其他教育活动,8,4,6.2,0.006,0.003
+402,0402,04,Caring for and Helping Non-Household Members,Activities Related to Non-Household Children's Education,非家庭儿童教育相关活动,7,6,5.25,0.005,0.003
+904,0904,09,Household Services,Lawn and Garden Services (not done by self),草坪花园服务（非自做）,6,6,5.083333333333333,0.004,0.003
+801,0801,08,Professional and Personal Care Services,Childcare Services,托育服务,6,6,0.9333333333333332,0.004,0.001
+602,0602,06,Educational Activities,Extracurricular School Activities (except sports),学校课外活动（非体育）,5,4,10.316666666666666,0.004,0.006
+403,0403,04,Caring for and Helping Non-Household Members,Activities Related to Non-Household Children's Health,非家庭儿童健康相关活动,4,4,13.633333333333333,0.003,0.007
+803,0803,08,Professional and Personal Care Services,Legal Services,法律服务,4,4,3.75,0.003,0.002
+1508,1508,15,Volunteer Activities,Security Procedures Related to Volunteer Activities,志愿活动安检程序,4,3,1.9166666666666667,0.003,0.001
+1507,1507,15,Volunteer Activities,Waiting Associated with Volunteer Activities,志愿活动相关等待,3,3,2.0,0.002,0.001
+499,0499,04,Caring for and Helping Non-Household Members,"Caring for and Helping Non-Household Members, n.e.c.",其他照顾和帮助非家庭成员,2,1,0.4166666666666667,0.001,0.0
+1299,1299,12,"Socializing, Relaxing, and Leisure","Socializing, Relaxing, and Leisure, n.e.c.",其他社交放松休闲,2,2,5.5,0.001,0.003
+599,0599,05,Work and Work-Related Activities,"Work and Work-Related Activities, n.e.c.",其他工作及相关活动,2,1,2.0,0.001,0.001
+199,0199,01,Personal Care,"Personal Care, n.e.c.",其他个人护理,1,1,4.0,0.001,0.002
+105,0105,01,Personal Care,Personal Care Emergencies,个人护理紧急事件,1,1,0.6666666666666666,0.001,0.0
+5099,5099,50,Data Codes,"Data codes, n.e.c.",其他数据编码,1,1,2.0,0.001,0.001
+899,0899,08,Professional and Personal Care Services,"Professional and Personal Services, n.e.c.",其他专业与个人服务,1,1,0.0833333333333333,0.001,0.0
+1602,1602,16,Telephone Calls,Waiting Associated with Telephone Calls,电话相关等待,1,1,2.0,0.001,0.001
+399,0399,03,Caring for and Helping Household Members,"Caring for and Helping Household Members, n.e.c.",其他照顾家庭成员,1,1,2.5,0.001,0.001

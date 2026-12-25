@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""在 ATUS 25 簇基础上，按 Habitat 3.0 室内仿真约束生成日程活动分类与映射。
+"""按 Habitat 3.0 室内仿真约束从 ATUS 2024 tier2 统计生成日程活动分类与映射。
+输入:
+  package1/atus_tier2_categories.csv
+  data/homecare/package1_raw/atus/data/atusact_2024.dat
 输出:
   package1/schedule_activity_taxonomy.csv
   package1/atus_tier2_schedule_mapping.csv
@@ -7,7 +10,8 @@
 """
 import os, pandas as pd
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RAW = "/home2/jiaodian/Habitat/data/homecare/package1_raw/atus/data/atusact_2024.dat"
+REPO = os.path.dirname(BASE)
+RAW = os.path.join(REPO, "data/homecare/package1_raw/atus/data/atusact_2024.dat")
 
 # activity_id: (label_en, label_zh, location, blacklist, support, description)
 TAX = {
@@ -83,8 +87,6 @@ put(["5001","5099"], "blacklist", note="C25 无法编码/未知")
 
 # ---- Build tier2 mapping ----
 t2 = pd.read_csv(os.path.join(BASE, "atus_tier2_categories.csv"), dtype={"TRTIER2":str,"TRTIER2_4D":str})
-old = pd.read_csv(os.path.join(BASE, "atus_tier2_cluster_mapping.csv"), dtype={"TRTIER2_4D":str})
-oldmap = dict(zip(old.TRTIER2_4D, old.cluster_id))
 missing = [c for c in t2.TRTIER2_4D if c not in M]
 assert not missing, missing
 rows=[]
@@ -93,7 +95,7 @@ for _,r in t2.iterrows():
     primary=aid.split("|")[0]
     rows.append({
       "TRTIER2_4D":code, "tier1_code":r.tier1_code, "nl_label":r.nl_label,
-      "nl_label_zh":r.nl_label_zh, "old_cluster_id":oldmap[code],
+      "nl_label_zh":r.nl_label_zh,
       "schedule_activity_id":aid, "schedule_activity_label_en":TAX[primary][0],
       "schedule_activity_label_zh":TAX[primary][1],
       "sub_label_en":se, "sub_label_zh":sz,

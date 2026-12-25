@@ -2,36 +2,55 @@
 
 对应 [HomecareVLA 技术 Pipeline：五个版本包](../docs/HomecareVLA技术Pipeline_五版本包.md) 中的「版本包一：作息与人物包」。
 
-## 目录结构
+## 当前内容
 
 ```text
 package1/
 ├── README.md
-├── data_sources.md                  # 数据源调研与获取方式（含不可达/需注册说明）
-├── source_registry.csv              # P1-S1 数据源注册表
-├── activity_ontology.json           # P1-S1 统一活动本体（待建）
-├── activity_mapping.csv             # P1-S1 活动映射表（待建）
-├── activity_mapping_test.json       # P1-S1 活动映射测试（待建）
-├── normalized_schedules/            # P1-S1 标准化作息日志（待建）
-├── personas/                        # P1-S2 人物画像（待建）
-├── schedules/                       # P1-S2 基准作息、历史作息（待建）
-├── schedule_generator_config.yaml   # P1-S2 生成器配置（待建）
-├── constraint_validation_report.json # P1-S2 约束校验报告（待建）
-├── distribution_comparison_report.html # P1-S2 经验分布对照报告（待建）
+├── activity_clustering_standard.md    # ATUS 标签聚类与日程活动标准
+├── data_sources.md                    # 数据源调研与获取方式
+├── source_registry.csv                # 数据源注册表
+├── schedule_activity_taxonomy.csv     # 21 个日程活动类别
+├── atus_tier2_categories.csv          # ATUS tier2 统计 + NL 标签
+├── atus_tier2_schedule_mapping.csv    # 99 个 tier2 → 日程活动/二级标签/拆分规则
+├── atus_schedule_activity_summary.csv # 最终规则的 ATUS 分布统计
+├── personas/
+│   ├── README.md                      # 四层 persona 结构与示例说明
+│   ├── persona_20240806242265.json
+│   ├── persona_20240907240849.json
+│   └── persona_20240907241916.json
 └── scripts/
-    ├── download_casas.sh
-    ├── download_atus.sh
-    └── download_nhats.md            # NHATS 注册后手工下载步骤
+    ├── download_atus.sh               # ATUS 2024 微数据下载
+    ├── download_casas.sh              # CASAS 活动标注数据下载
+    ├── download_nhats.md              # NHATS 注册后手工下载步骤
+    ├── build_schedule_activity_mapping.py # 生成活动分类/映射/统计
+    └── build_persona_hierarchy.py     # 从 ATUS 单日生成四层 persona
 ```
 
-## 原始数据位置
+## 使用流程
 
-原始数据不入 Git，统一存放在：
+```bash
+# 1. 下载 ATUS 2024 原始数据（若尚未下载）
+bash package1/scripts/download_atus.sh
+
+# 2. 生成活动分类标准、tier2 映射与统计
+python3 package1/scripts/build_schedule_activity_mapping.py
+
+# 3. 生成四层 persona
+python3 package1/scripts/build_persona_hierarchy.py
+```
+
+原始数据位于 `data/homecare/package1_raw/`（不入 Git）：
 
 ```text
 data/homecare/package1_raw/
-├── atus/        # ATUS 2024 微数据（data/）与官方文档/数据字典（docs/）
-└── casas/       # CASAS labeled_data.zip（仅活动标注包）及解压后的 labeled/*.csv
+├── atus/    # ATUS 2024 微数据与官方文档
+└── casas/   # CASAS labeled_data.zip（活动标注包）及解压文件
 ```
 
-下载脚本见 `package1/scripts/`，均支持断点续传与 SHA256 校验。
+## 说明
+
+- **核心假设**：ATUS 抽样得到的单日作息即该人物的理想每日计划。
+- 四层 persona 结构统一为 `layers.<layer>.events.<activity_id> = [{start_min, duration_min}, ...]`。
+- 服药事件额外携带 `timing_category`（`before_meal` / `empty_stomach` / `after_meal` / `before_sleep` / `unclassified`）与 `timing_matches`。
+- 早期的 25 簇聚类、CASAS 探索脚本/中间输出、采样日志和服药明细等已归档到本地 `data/homecare/package1_archive/`，不进入 Git。

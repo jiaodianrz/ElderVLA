@@ -139,25 +139,61 @@ ATUS 的活动数据包含活动编码、持续时间、起止时间和活动地
 ### 处理
 
 1. 登记来源、版本、访问日期、许可和适用人群。
-2. 建立统一活动本体：
+2. 建立统一活动本体（2026-12 更新版，基于 ATUS 2024 与 Habitat 3.0 室内仿真约束）：
+
+当前版本将 ATUS 2024 的 99 个 tier2 类别映射为 **21 个日程活动类别**（20 个可模拟活动 + 1 个黑名单），替代早期 12 类草案：
+
+| activity_id | 中文标签 | 默认位置 | 说明 |
+|---|---|---|---|
+| `sleep` | 睡眠 | bedroom | 保留 |
+| `washing_up` | 洗漱与个人护理 | bathroom | 洗漱与个人护理统一归为洗漱，默认洗手间 |
+| `medication` | 服药/健康自我管理 | indoor_unspecified | ATUS 0103 作为服药代理 |
+| `breakfast` | 早餐 | dining_room | 1101 按开始时间 04:00–10:59 拆分 |
+| `lunch` | 午餐 | dining_room | 1101 按开始时间 11:00–15:59 拆分 |
+| `dinner` | 晚餐/夜间进食 | dining_room | 1101 按开始时间 16:00–03:59 拆分 |
+| `drinking` | 饮水 | indoor_unspecified | ATUS 无独立饮水字段，需专家规则补充 |
+| `meal_preparation` | 备餐 | kitchen | 0202 按 TRCODE 020201 拆出 |
+| `plating_serving` | 摆盘上菜 | kitchen_dining | 0202 按 TRCODE 020202 拆出，厨房—餐厅交互 |
+| `kitchen_cleanup` | 餐后清理 | kitchen_dining | 0202 按 TRCODE 020203 拆出，厨房—餐厅交互 |
+| `housework` | 日常家务与清洁 | indoor_unspecified | 保留 |
+| `indoor_home_maintenance` | 室内维护 | indoor_unspecified | 仅保留 0203、0208；其它室外/车辆项入黑名单 |
+| `indoor_gardening` | 室内园艺 | indoor_unspecified | 园艺服务按室内园艺处理 |
+| `pet_companionship` | 宠物陪伴 | indoor_unspecified | 0206 动物与宠物 |
+| `work_from_home` | 居家办公 | indoor_unspecified | 家庭/财务/公共事务、工作、教育统一合并 |
+| `watch_tv` | 看电视 | living_room | 放松休闲统一归为看电视 |
+| `exercise` | 体育锻炼 | indoor_unspecified | 保留 |
+| `phone_call` | 打电话 | indoor_unspecified | 电话与远程联系统一归为打电话 |
+| `internet_use` | 上网 | indoor_unspecified | 购物调研等；网络购物无法从 0701 拆分 |
+| `outdoor_service` | 外出服务 | outdoor/off-scene | 兽医、商店购物、就医、社交、室外志愿服务、出行等，保留二级标签 |
+| `blacklist` | 黑名单（不模拟） | not_simulated | 不生成日程与模型观察 |
+
+- `outdoor_service` 二级标签：`veterinary`、`pet_service`、`store_shopping`、`medical_care`、`social`、`volunteering`，以及出行 18xx 的目的二级标签（`personal_care`、`household_activities`、`care_household_members`、`care_nonhousehold_members`、`work`、`education`、`consumer_purchases`、`personal_care_services`、`household_services`、`government_services`、`eating_drinking`、`social_leisure`、`sports_recreation`、`religious_spiritual`、`volunteering`、`telephone_calls`、`travel_security`、`other_travel`）。
+- 黑名单：个人私密事务（0104/0105/0199）；照看儿童/孙辈与成年人（0301–0305、0399、0401–0405、0499、0801，因引入第三者）；宗教/灵性活动（1401）；无法编码/未知（5001/5099）；室外维护、车辆及无法确认室内的维修服务（0204/0207/0902/0905）；室内志愿服务（15xx 中 `TEWHERE == 1`）；饮食等待（1102）。
+- 拆分规则：1101 按开始时间拆三餐；0202 按 TRCODE 拆备餐/摆盘/清理；15xx 志愿服务按 `TEWHERE == 1` 区分室内（黑名单）与外出；0701 默认归外出服务/商店购物，`0702` 购物调研归上网（ATUS 无购物渠道字段，电话/网络购物无法直接拆分）。
+- 详细标准与完整映射见 `package1/activity_clustering_standard.md`、`package1/atus_tier2_schedule_mapping.csv`。
+
+3. 将原始活动映射为统一格式（2026-12 修正版）：
 
 ```text
-sleep、toileting、eating、medication、hydration、
-meal_preparation、hygiene、mobility、rest、social、
-exercise、unknown
-```
-
-3. 将原始活动映射为统一格式：
-
-```text
-activity_id、start_min、duration_min、location、
+activity_id、sub_label、start_ts、end_ts、duration_min、diary_day_index、
+diary_date、calendar_date、location、location_source、meal_role、sleep_role、
+meal_anchor、care_anchor_eligible、source_indices、source_trcodes、
 assistance_required、source_type、source_id_hash
 ```
+
+时间与日志修正要求：
+
+- ATUS 日记日边界为 **04:00**（当日 04:00 至次日 04:00）；`00:00–04:00` 属于日记次日凌晨。内部日志必须保存绝对 `start_ts/end_ts`（ISO 8601）、`diary_day_index` 与 `calendar_date`，不能只按 `HH:MM` 排序。
+- 单日窗口覆盖 1,440 分钟；连续 7 天日记窗口总长必须为 **7 × 1440 = 10080 分钟**，`diary_day_index=0..6` 连续且无重叠/空档。
+- 相邻同标签碎片可合并，但必须保留 `source_indices`、`source_trcodes` 与逐片段来源明细。
+- 位置处理必须回查原始 `TEWHERE`：非家居时段不得套用室内默认位置（如浴室）；连续非家居时段形成 `leave_home → outing → return_home` 外出包络，顶层为 `outdoor_service`，内部购物/个人护理/交通等保留为 `secondary_records`；聚类标签与 `TEWHERE` 冲突时保留观测位置并标记冲突。
+- 聚类本体 `activity_id` 不变，另加辅助字段：`meal_role`（`main_breakfast/main_lunch/main_dinner/other_eating`）与 `sleep_role`（`night_sleep/nap`）。护理规则只能锚定 `main_*` 主餐锚点或明确的进食事件；固定时间窗产生的 `other_eating` 不得作为第二个主餐锚点。
+- 生成前须审计未映射活动、黑名单活动与空档；异常长时 `watch_tv`（如 880 分钟且存在 465 分钟连续段）必须核查来源并标记异常，不得直接当作稳定正常习惯复制七天。
 
 ### 输出
 
 - 可机读的数据源注册表；
-- 活动映射表；
+- 活动本体与映射表；
 - 标准化作息日志。
 
 ### Deliverable
@@ -165,6 +201,9 @@ assistance_required、source_type、source_id_hash
 ```text
 source_registry.csv
 activity_ontology.json
+schedule_activity_taxonomy.csv
+atus_tier2_schedule_mapping.csv
+atus_schedule_activity_summary.csv
 activity_mapping.csv
 normalized_schedules/
 activity_mapping_test.json
@@ -173,11 +212,14 @@ activity_mapping_test.json
 ### 验收要求
 
 - 所有进入生成器的活动必须具有统一的 `activity_id`，不得保留未说明的自由文本类别。
+- 黑名单类别不得进入日程模拟或模型观察；`outdoor_service` 必须带合法二级标签。
 - 完整日记必须覆盖 24 小时；缺失时段显式标为 `unknown`，不得自动补成睡眠或休息。
 - 活动时间不得重叠，时长统一为分钟。
 - 每条记录都能追溯到来源类型和匿名化来源编号。
 - 数据源没有提供的字段必须标为缺失，不得根据年龄或疾病名称臆造。
+- ATUS tier2 映射必须 99/99 全部覆盖；代理类别（如 0103 作为 medication、1101 拆三餐、drinking 为专家规则）必须在映射中显式标记来源与近似性质。
 - 活动映射测试覆盖所有进入生成器的原始活动类型。
+- 日志时间必须通过 04:00 日记边界、绝对时间戳、`diary_day_index`/`calendar_date` 与 7 天 10080 分钟窗口校验；外出包络、主餐/睡眠角色及长时休闲审计字段完整。
 
 ## 1.3 步骤 P1-S2：人物画像与基准作息生成
 

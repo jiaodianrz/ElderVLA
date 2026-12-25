@@ -1,0 +1,120 @@
+{
+  "persona_id": "persona_20240806242265",
+  "synthetic": true,
+  "atus_case_id": "20240806242265",
+  "age": 77,
+  "sex": "male",
+  "diary_date": "20240802",
+  "layers": {
+    "medical_persona": {
+      "events": {}
+    },
+    "routine_persona": {
+      "events": {
+        "sleep": [
+          {
+            "start_min": 1320.0,
+            "duration_min": 360
+          }
+        ],
+        "washing_up": [
+          {
+            "start_min": 560.0,
+            "duration_min": 15
+          },
+          {
+            "start_min": 1110.0,
+            "duration_min": 30
+          }
+        ],
+        "breakfast": [
+          {
+            "start_min": 435.0,
+            "duration_min": 10
+          }
+        ],
+        "lunch": [
+          {
+            "start_min": 750.0,
+            "duration_min": 30
+          }
+        ],
+        "dinner": [
+          {
+            "start_min": 1080.0,
+            "duration_min": 30
+          }
+        ],
+        "meal_preparation": [
+          {
+            "start_min": 420.0,
+            "duration_min": 5
+          },
+          {
+            "start_min": 425.0,
+            "duration_min": 10
+          }
+        ]
+      }
+    },
+    "daily_persona": {
+      "events": {}
+    },
+    "preference_persona": {
+      "events": {
+        "watch_tv": [
+          {
+            "start_min": 445.0,
+            "duration_min": 95
+          },
+          {
+            "start_min": 705.0,
+            "duration_min": 45
+          },
+          {
+            "start_min": 960.0,
+            "duration_min": 120
+          },
+          {
+            "start_min": 1140.0,
+            "duration_min": 180
+          }
+        ],
+        "outdoor_service": [
+          {
+            "start_min": 540.0,
+            "duration_min": 10
+          },
+          {
+            "start_min": 550.0,
+            "duration_min": 5
+          },
+          {
+            "start_min": 555.0,
+            "duration_min": 5
+          },
+          {
+            "start_min": 575.0,
+            "duration_min": 10
+          }
+        ],
+        "indoor_gardening": [
+          {
+            "start_min": 585.0,
+            "duration_min": 120
+          },
+          {
+            "start_min": 780.0,
+            "duration_min": 120
+          }
+        ],
+        "indoor_home_maintenance": [
+          {
+            "start_min": 900.0,
+            "duration_min": 60
+          }
+        ]
+      }
+    }
+  }
+}

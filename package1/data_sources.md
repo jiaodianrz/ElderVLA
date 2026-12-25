@@ -25,7 +25,7 @@
 - 官网：<https://casas.wsu.edu/datasets/>，官方数据已迁移至 Zenodo record 15708568（DOI: 10.5281/zenodo.15708568），标题 *CASAS Smart Home dataset - free living, motion, door, activity labels*，CC-BY-4.0。
 - 该记录含三个文件：`data.zip`（2.7 GB 原始传感器流）、`labeled_data.zip`（236 MB 活动标注）、`floorplans.zip`（15 MB 户型图）。
 - 按当前要求**仅下载 `labeled_data.zip`（活动标注）**。下载脚本：`scripts/download_casas.sh`。
-- 已下载并验证：`labeled_data.zip` 236,037,656 字节，MD5 `ec37d679e85a6ae39e84994888afd514` 与 Zenodo 记录一致，SHA256 `7d9e9763…4b0091`；已安全解压到 `casas/labeled/`，共 82 个 CSV（约 1.2 GB，约 2635 万行传感器/活动事件）。
+- 已下载并验证：`labeled_data.zip` 236,037,656 字节，MD5 `ec37d679e85a6ae39e84994888afd514` 与 Zenodo 记录一致，SHA256 `7d9e9763…4b0091`；已安全解压到 `data/homecare/package1_raw/casas/labeled/`，共 82 个 CSV（约 1.2 GB，约 2635 万行传感器/活动事件）。
 - 该数据集仅提供传感器事件与活动标签，不提供视觉动作与护理决策真值。
 
 ## NHATS

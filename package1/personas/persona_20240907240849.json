@@ -1,0 +1,137 @@
+{
+  "persona_id": "persona_20240907240849",
+  "synthetic": true,
+  "atus_case_id": "20240907240849",
+  "age": 80,
+  "sex": "female",
+  "diary_date": "20240907",
+  "layers": {
+    "medical_persona": {
+      "events": {
+        "medication": [
+          {
+            "start_min": 300.0,
+            "duration_min": 10,
+            "timing_category": "after_meal",
+            "timing_matches": [
+              "after_meal"
+            ]
+          },
+          {
+            "start_min": 1180.0,
+            "duration_min": 15,
+            "timing_category": "after_meal",
+            "timing_matches": [
+              "after_meal",
+              "before_sleep"
+            ]
+          }
+        ]
+      }
+    },
+    "routine_persona": {
+      "events": {
+        "sleep": [
+          {
+            "start_min": 1225.0,
+            "duration_min": 455
+          }
+        ],
+        "washing_up": [
+          {
+            "start_min": 290.0,
+            "duration_min": 10
+          }
+        ],
+        "breakfast": [
+          {
+            "start_min": 275.0,
+            "duration_min": 15
+          }
+        ],
+        "lunch": [
+          {
+            "start_min": 710.0,
+            "duration_min": 30
+          }
+        ],
+        "dinner": [
+          {
+            "start_min": 1090.0,
+            "duration_min": 30
+          }
+        ],
+        "meal_preparation": [
+          {
+            "start_min": 690.0,
+            "duration_min": 20
+          }
+        ],
+        "kitchen_cleanup": [
+          {
+            "start_min": 550.0,
+            "duration_min": 20
+          }
+        ]
+      }
+    },
+    "daily_persona": {
+      "events": {
+        "pet_companionship": [
+          {
+            "start_min": 255.0,
+            "duration_min": 20
+          },
+          {
+            "start_min": 955.0,
+            "duration_min": 15
+          }
+        ]
+      }
+    },
+    "preference_persona": {
+      "events": {
+        "watch_tv": [
+          {
+            "start_min": 310.0,
+            "duration_min": 180
+          },
+          {
+            "start_min": 570.0,
+            "duration_min": 120
+          },
+          {
+            "start_min": 775.0,
+            "duration_min": 180
+          },
+          {
+            "start_min": 970.0,
+            "duration_min": 120
+          },
+          {
+            "start_min": 1120.0,
+            "duration_min": 60
+          },
+          {
+            "start_min": 1195.0,
+            "duration_min": 30
+          }
+        ],
+        "outdoor_service": [
+          {
+            "start_min": 740.0,
+            "duration_min": 10
+          },
+          {
+            "start_min": 750.0,
+            "duration_min": 15
+          },
+          {
+            "start_min": 765.0,
+            "duration_min": 10
+          }
+        ]
+      }
+    }
+  }
+}
